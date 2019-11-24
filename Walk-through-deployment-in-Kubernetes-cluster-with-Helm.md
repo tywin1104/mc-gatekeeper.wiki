@@ -26,7 +26,10 @@ Helm is use to easily package and deploy the whole stack of components into Kube
 
 6. Ready to depoly
 
-Before deploy, make sure you change the configurations inside the chart directory for both backend and frontend. You should see comments describing each available configuration options. Make sure you fill in the correct config value that you prepared in above steps.
+Before deploy, make sure you change the configurations inside the chart directory for both backend and frontend. 
+You should see comments describing each available configuration options. Make sure you fill in the correct config value that you prepared in above steps.
 
 From the `mac-whitelist` directory, issue a `helm install --name <> .` command to deploy the application. 
+For the container image, you could use the public image I provided there. Change the tag to 1.0.0 for stable release unless you want to build your own.
+
 Once complete, you could use `kubectl` or go to the GKE console to see the `ingress` resource where you will see a public available ip address for the client application. Go to the link and you will see the application running there. It will take around 10 minutes for the ingress to setup.
