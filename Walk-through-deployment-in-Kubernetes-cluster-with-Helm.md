@@ -33,3 +33,5 @@ From the `mac-whitelist` directory, issue a `helm install --name <> .` command t
 For the container image, you could use the public image I provided there. Change the tag to 1.0.0 for stable release unless you want to build your own.
 
 Once complete, you could use `kubectl` or go to the GKE console to see the `ingress` resource where you will see a public available ip address for the client application. Go to the link and you will see the application running there. It will take around 10 minutes for the ingress to setup.
+
+**Note**: Be sure to check out the templates in the chart and especially the `values.yaml` files. The value files contains all configuration details in order to run the application properly. You need to change those values to your own configured values. You might need to change the chart templates a little bit depending on different cloud providers or if you want to configure https.
